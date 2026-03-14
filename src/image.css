@@ -1,0 +1,140 @@
+/* ── Image plugin styles ── */
+
+/* ── Drag & drop cursor for images ── */
+.rte-content img[draggable="true"] {
+  cursor: grab;
+}
+.rte-content img[draggable="true"]:active {
+  cursor: grabbing;
+}
+
+/* ── Dimension input row (input + px/% toggle) ── */
+.rte-dim-row {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.rte-dim-row .input,
+.rte-dim-row .form-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.rte-unit-toggle {
+  display: flex;
+  background: var(--admin-surface-2);
+  border: 1px solid var(--admin-border);
+  border-radius: var(--admin-radius-sm);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.rte-unit-toggle button {
+  border: none;
+  background: none;
+  color: var(--admin-muted);
+  font-size: 11px;
+  font-weight: 600;
+  font-family: var(--admin-font);
+  padding: 0 6px;
+  height: 30px;
+  cursor: pointer;
+  transition: background var(--admin-transition), color var(--admin-transition);
+}
+
+.rte-unit-toggle button:hover {
+  color: var(--admin-text);
+}
+
+.rte-unit-toggle button.active {
+  background: var(--admin-primary);
+  color: #fff;
+}
+
+/* ── Image selection overlay ── */
+.rte-img-overlay {
+  position: fixed;
+  pointer-events: none;
+  outline: 2px solid var(--admin-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+  z-index: 100;
+}
+
+.rte-img-size-badge {
+  position: absolute;
+  top: -22px;
+  left: 0;
+  background: var(--admin-primary);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+  font-family: ui-monospace, monospace;
+  padding: 2px 6px;
+  border-radius: var(--admin-radius-sm);
+  pointer-events: none;
+  white-space: nowrap;
+  line-height: 1.6;
+}
+
+.rte-img-resize-handle {
+  position: absolute;
+  top: -13px;
+  right: -13px;
+  width: 26px;
+  height: 26px;
+  background: var(--admin-primary);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: nw-resize;
+  pointer-events: all;
+  user-select: none;
+  line-height: 1;
+  transition: transform 0.1s;
+}
+.rte-img-resize-handle:hover { transform: scale(1.15); }
+
+/* ── Image edit popover ── */
+.rte-img-popover {
+  position: fixed;
+  background: var(--admin-surface);
+  border: 1px solid var(--admin-border);
+  border-radius: var(--admin-radius);
+  box-shadow: var(--admin-shadow);
+  padding: var(--admin-space-3);
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--admin-space-3);
+  z-index: 300;
+}
+
+.rte-img-popover-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rte-img-popover-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--admin-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.rte-img-popover-row .input {
+  height: 32px;
+  font-size: 13px;
+}
+
+.rte-img-popover-actions {
+  display: flex;
+  gap: 8px;
+  padding-top: 4px;
+}

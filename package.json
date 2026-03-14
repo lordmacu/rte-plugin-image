@@ -1,0 +1,13 @@
+{
+  "name": "rte-plugin-image",
+  "version": "0.1.0",
+  "description": "Image upload plugin for the CMS RichTextEditor",
+  "main": "src/index.ts",
+  "files": ["src"],
+  "keywords": ["rte-plugin", "rich-text-editor", "cms", "image", "plugin", "nextjs"],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
